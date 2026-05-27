@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+.env
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+*.ipynb_checkpoints/
+
+# model artefacts — uncomment if you don't want to version checkpoints
+# *.pt
+# *.pth
+# *.ckpt
+# checkpoints/
+
+# data — don't commit registry exports
+*.csv
+*.tsv
+*.parquet
+*.feather
+data/
